@@ -1,0 +1,16 @@
+{
+  "welcome": "🆘 <b>SOS SURVIVE</b>\n\nHi! I'm your emergency assistant.\n\n📱 App works <b>offline</b>\n🗺️ <b>98 solutions</b> for emergencies\n🌍 <b>2 languages</b>: Russian & English\n\n👉 <a href='https://zimatoken.github.io/sos-survive/'>Download app</a>",
+  "sos_title": "🚨 <b>SOS ACTIVATED</b>",
+  "sos_text": "1️⃣ Open <b>SOS SURVIVE</b>\n2️⃣ Press <b>SOS — I'm in danger</b>\n3️⃣ Enter contact phone\n4️⃣ Press <b>SEND SOS</b>\n\n📱 App will send <b>SMS</b> with coordinates\n\n⚠️ <b>If no signal:</b>\n• 3 fires in triangle\n• Mirror for sun\n• Whistle (3 short)",
+  "water_text": "💧 <b>Water — finding & purification</b>\n\n<b>17 solutions</b> in app:\n\n🌲 <b>In forest:</b>\n• Birch sap (spring)\n• Boiling from stream\n• Sand filter\n\n🏜️ <b>In desert:</b>\n• Solar still\n• Cactus water\n\n🏔️ <b>In mountains:</b>\n• Snow melting\n• Spring search",
+  "fire_text": "🔥 <b>Fire — starting</b>\n\n<b>14 solutions</b> in app:\n\n🪄 <b>With gear:</b>\n• Matches / lighter\n• Magnesium stick\n• Lens / glasses\n\n🪚 <b>Without gear:</b>\n• Bow drill\n• Hand drill\n• Fire plow",
+  "shelter_text": "🏠 <b>Shelter — protection</b>\n\n<b>14 solutions</b> in app:\n\n🧊 <b>With tarp:</b>\n• Tarp shelter\n\n🌲 <b>In forest:</b>\n• Lean-to\n• Debris hut\n• A-frame\n\n❄️ <b>Winter:</b>\n• Snow cave",
+  "food_text": "🍖 <b>Food — foraging</b>\n\n<b>13 solutions</b> in app:\n\n🐛 <b>Insects:</b>\n• Edible insects & larvae\n\n🍓 <b>Plants:</b>\n• Berries & edible plants\n\n🦀 <b>Coast:</b>\n• Shells, crabs, seaweed\n\n🎣 <b>Fishing:</b>\n• By hand / spear\n• Bottle trap",
+  "med_text": "🩹 <b>Medicine — first aid</b>\n\n<b>14 solutions</b> in app:\n\n🩸 <b>Bleeding:</b>\n• Direct pressure\n• Tourniquet for arterial\n\n🦴 <b>Fracture:</b>\n• Splint / immobilization\n\n🔥 <b>Burn:</b>\n• Cool under water\n\n🐍 <b>Snake bite:</b>\n• Don't suck venom!\n• Immobilize limb",
+  "nav_text": "🧭 <b>Navigation — orientation</b>\n\n<b>15 solutions</b> in app:\n\n🧭 <b>With compass:</b>\n• Basic navigation\n\n☀️ <b>Day:</b>\n• By sun and shadow\n• By watch and sun\n\n⭐ <b>Night:</b>\n• By stars (Polaris)\n• By Moon\n\n🌿 <b>Nature:</b>\n• Moss, trees, anthills",
+  "kit_text": "🎒 <b>Kit — checklists</b>\n\n<b>6 checklists</b> in app:\n\n🌲 <b>Forest 1-2 days:</b>\n• Water, food, knife, matches\n• Flashlight, first aid\n\n🌲 <b>Forest 3-7 days:</b>\n• Tent, sleeping bag\n• Full kit\n\n🏙️ <b>City / travel:</b>\n• Documents, phone",
+  "donate_text": "💳 <b>Support the project</b>\n\n❤️ Thank you for wanting to help!\n\n💎 <b>All funds go to:</b>\n• App development\n• Adding new solutions\n• Helping people in emergencies\n\n🔗 <a href='https://www.tinkoff.ru/rm/zima.token1/5z4YV31214'>Support via T-Bank</a>",
+  "lang_changed": "✅ Language changed to {lang}",
+  "unknown": "❓ Unknown command. Use menu 👇",
+  "error": "⚠️ An error occurred. Try /start"
+}
